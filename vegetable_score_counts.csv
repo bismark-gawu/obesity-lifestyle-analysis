@@ -1,0 +1,4 @@
+Vegetable_score_band,Insufficient_Weight,Normal_Weight,Overweight_Level_I,Overweight_Level_II,Obesity_Type_I,Obesity_Type_II,Obesity_Type_III
+1–1.5,23,18,14,9,17,21,0
+>1.5–2.5,86,155,186,192,256,138,0
+>2.5–3,163,114,90,89,78,138,324
