@@ -1,0 +1,4 @@
+Technology_score_band,Insufficient_Weight,Normal_Weight,Overweight_Level_I,Overweight_Level_II,Obesity_Type_I,Obesity_Type_II,Obesity_Type_III
+0–0.5,94,129,164,114,169,173,109
+>0.5–1.5,127,122,82,145,121,103,215
+>1.5–2,51,36,44,31,61,21,0
